@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the main purpose of the document?",
+    "ground_truth": "The document describes the system architecture and key features."
+  },
+  {
+    "question": "What are the key findings or conclusions?",
+    "ground_truth": "The key findings are summarized in the conclusions section."
+  },
+  {
+    "question": "What methodology was used?",
+    "ground_truth": "The methodology section describes the approach taken."
+  },
+  {
+    "question": "What are the recommendations?",
+    "ground_truth": "Recommendations are provided in the final section."
+  },
+  {
+    "question": "What data sources were used?",
+    "ground_truth": "Data sources are described in the data section."
+  }
+]
